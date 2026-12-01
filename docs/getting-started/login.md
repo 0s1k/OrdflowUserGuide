@@ -36,8 +36,25 @@ After you click **Sign In**, Ordflow sends a code to your phone by text message.
     Tick this only on **your own** computer. Ordflow then won't ask for a code on this browser for 30 days. Don't tick it on a shared or public computer.
 
 - **Didn't get the code?** Wait a minute, then click **Send a new code**.
-- **Can't use your phone?** Click **Use a recovery code**. <!-- TODO: where users get recovery codes -->
+- **Can't use your phone?** Use a recovery code. See below.
 - **Wrong account?** Click **Back to sign in**.
+
+### Use a recovery code {#recovery-code}
+
+1. On the code screen, click **Use a recovery code**.
+2. Type your recovery code and click **Continue**.
+
+<div class="hotspot-figure" markdown>
+![Enter a recovery code](../assets/img/getting-started/login-recovery-code.jpg)
+<button class="hotspot" style="left:30%;top:54.6%" data-tip="Type your recovery code">1</button>
+<button class="hotspot" style="left:30%;top:63.8%" data-tip="Click Continue">2</button>
+<button class="hotspot" style="left:30%;top:74.2%" data-tip="Back to the code from your phone">3</button>
+</div>
+
+To go back to the code from your phone, click **Use a code from your phone or app**.
+
+!!! question "No access to your phone and no recovery code?"
+    Write to [customer.service@mailogs.com](mailto:customer.service@mailogs.com) and we'll help you sign in.
 
 ## Forgot your password?
 

@@ -36,8 +36,25 @@
     סמנו את האפשרות הזו רק במחשב **האישי** שלכם. כך Ordflow לא תבקש קוד בדפדפן הזה במשך 30 יום. אל תסמנו אותה במחשב משותף או ציבורי.
 
 - **לא קיבלתם קוד?** המתינו דקה ולחצו על **Send a new code**.
-- **אין לכם גישה לטלפון?** לחצו על **Use a recovery code** (שימוש בקוד שחזור). <!-- TODO: מאיפה מקבלים קודי שחזור -->
+- **אין לכם גישה לטלפון?** השתמשו בקוד שחזור. ראו בהמשך.
 - **נכנסתם לחשבון הלא נכון?** לחצו על **Back to sign in**.
+
+### שימוש בקוד שחזור {#recovery-code}
+
+1. במסך הקוד, לחצו על **Use a recovery code**.
+2. הקלידו את קוד השחזור ולחצו על **Continue**.
+
+<div class="hotspot-figure" markdown>
+![מסך הזנת קוד שחזור](../assets/img/getting-started/login-recovery-code.jpg)
+<button class="hotspot" style="left:30%;top:54.6%" data-tip="הקלידו את קוד השחזור">1</button>
+<button class="hotspot" style="left:30%;top:63.8%" data-tip="לחצו על Continue">2</button>
+<button class="hotspot" style="left:30%;top:74.2%" data-tip="חזרה לקוד מהטלפון">3</button>
+</div>
+
+כדי לחזור לקוד מהטלפון, לחצו על **Use a code from your phone or app**.
+
+!!! question "אין לכם גישה לטלפון וגם אין קוד שחזור?"
+    כתבו ל-[customer.service@mailogs.com](mailto:customer.service@mailogs.com) ונעזור לכם להיכנס.
 
 ## שכחתם את הסיסמה?
 
