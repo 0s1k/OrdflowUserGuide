@@ -6,6 +6,7 @@
 2. Enter your **Email**.
 3. Enter your **Password**.
 4. Click **Sign In**. The button turns active once both fields are filled in.
+5. Enter the code we send to your phone. See [below](#two-step-code).
 
 <div class="hotspot-figure" markdown>
 ![Ordflow sign-in screen](../assets/img/login.png)
@@ -14,6 +15,29 @@
 <button class="hotspot" style="left:24.5%;top:77.7%" data-tip="Click Sign In">3</button>
 <button class="hotspot" style="left:76%;top:77.7%" data-tip="Forgot your password? Click here">4</button>
 </div>
+
+## Enter the code from your phone {#two-step-code}
+
+After you click **Sign In**, Ordflow sends a code to your phone by text message.
+
+1. Type the code in the box.
+2. Click **Continue**.
+
+<div class="hotspot-figure" markdown>
+![Enter the code we sent to your phone](../assets/img/getting-started/login-code.jpg)
+<button class="hotspot" style="left:30%;top:51.5%" data-tip="Type the code you got on your phone">1</button>
+<button class="hotspot" style="left:30%;top:61.1%" data-tip="Tick only on your own computer">2</button>
+<button class="hotspot" style="left:30%;top:67.2%" data-tip="Click Continue">3</button>
+<button class="hotspot" style="left:30%;top:77%" data-tip="Didn't get the code? Send a new one">4</button>
+<button class="hotspot" style="left:62%;top:77%" data-tip="Can't use your phone? Use a recovery code">5</button>
+</div>
+
+!!! tip "Don't ask for a code on this browser for 30 days"
+    Tick this only on **your own** computer. Ordflow then won't ask for a code on this browser for 30 days. Don't tick it on a shared or public computer.
+
+- **Didn't get the code?** Wait a minute, then click **Send a new code**.
+- **Can't use your phone?** Click **Use a recovery code**. <!-- TODO: where users get recovery codes -->
+- **Wrong account?** Click **Back to sign in**.
 
 ## Forgot your password?
 

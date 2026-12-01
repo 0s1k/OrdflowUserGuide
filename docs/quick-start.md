@@ -11,7 +11,7 @@ The whole journey from login to pickup, one step per screen. Each step links to 
 
 ### 1. Log in
 
-Go to [app.ordflow.com](https://app.ordflow.com) and sign in with your email and password.
+Go to [app.ordflow.com](https://app.ordflow.com) and sign in with your email and password, then enter the code sent to your phone.
 
 [Logging in →](getting-started/login.md)
 

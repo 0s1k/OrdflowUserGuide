@@ -11,7 +11,7 @@
 
 ### 1. התחברות
 
-היכנסו ל-[app.ordflow.com](https://app.ordflow.com) והתחברו עם המייל והסיסמה.
+היכנסו ל-[app.ordflow.com](https://app.ordflow.com) והתחברו עם המייל והסיסמה, ואז הזינו את הקוד שנשלח לטלפון.
 
 [התחברות ←](getting-started/login.md)
 
