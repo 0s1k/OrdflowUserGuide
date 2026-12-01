@@ -57,6 +57,7 @@ nav:
       - Order details: orders/order-details.md
       - Create shipping labels: orders/create-labels.md
       - Express shipments: orders/express.md
+      - Extended liability: orders/extended-liability.md
       - Shipments: orders/shipments.md
       - Shipping documents: orders/documents.md
       - Reports and history: orders/reports.md
@@ -107,6 +108,7 @@ plugins:
             Order details: פרטי הזמנה
             Create shipping labels: הפקת מדבקות משלוח
             Express shipments: משלוחי אקספרס
+            Extended liability: הרחבת אחריות
             Shipments: משלוחים
             Shipping documents: מסמכי משלוח
             Reports and history: דוחות והיסטוריה
