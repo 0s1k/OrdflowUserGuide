@@ -41,7 +41,7 @@ Most sellers need these presets:
 | **Package** | **Your packaging**, then enter the size (length × width × height, in cm). |
 | **Purpose** | **Commercial** if you're selling the goods. |
 | **Signature** | **Not Required**, unless you need proof of delivery. |
-| **Insurance** | **None**, unless the shipment is high value. |
+| **Insurance** | **None**. Choose insurance per shipment instead. See [Extended liability](../orders/extended-liability.md). |
 | **Print** | Leave the default. |
 
 <div class="hotspot-figure" markdown>

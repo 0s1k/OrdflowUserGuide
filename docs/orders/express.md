@@ -20,7 +20,7 @@ Create a preset for Express once, in [Settings › Shipments](../setup/presets.m
 | **Package** | **Your packaging**, with its size in cm. |
 | **Duty** | **DDU**. See below. |
 | **Purpose** | **Commercial**. |
-| **Signature**, **Insurance** | **Not Required**, **None**. |
+| **Signature**, **Insurance** | **Not Required**, **None**. To protect a shipment, see [Extended liability](extended-liability.md). |
 
 <div class="grid-2" markdown>
 

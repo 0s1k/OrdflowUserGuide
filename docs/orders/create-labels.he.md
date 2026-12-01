@@ -42,7 +42,7 @@
 | **Weight** | המשקל **לכל פריט**. ראו את האזהרה בהמשך. |
 | **Service** | שירות המשלוח. הוא חייב להתאים ליעד: ראו [כללי משלוח](rules.md). |
 | **Package**,‏ **Size** | האריזה שלכם והמידות שלה בס״מ. |
-| **Purpose**,‏ **Signature**,‏ **Insurance** | בדרך כלל **Commercial**,‏ **Not Required** ו-**None**. |
+| **Purpose**,‏ **Signature**,‏ **Insurance** | בדרך כלל **Commercial**,‏ **Not Required** ו-**None**. כדי להגן על משלוח, ראו [הרחבת אחריות](extended-liability.md). |
 | **VAT Code** | מתמלא אוטומטית. ראו בהמשך. |
 
 !!! danger "המשקל הוא לכל פריט"

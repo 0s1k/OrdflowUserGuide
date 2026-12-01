@@ -41,7 +41,7 @@
 | **Package** | **Your packaging**, ואז הזינו את המידות (אורך × רוחב × גובה, בס״מ). |
 | **Purpose** | **Commercial** אם אתם מוכרים את הסחורה. |
 | **Signature** | **Not Required**, אלא אם נדרש אישור מסירה. |
-| **Insurance** | **None**, אלא אם מדובר במשלוח בשווי גבוה. |
+| **Insurance** | **None**. את הביטוח בוחרים לכל משלוח בנפרד. ראו [הרחבת אחריות](../orders/extended-liability.md). |
 | **Print** | השאירו את ברירת המחדל. |
 
 <div class="hotspot-figure" markdown>

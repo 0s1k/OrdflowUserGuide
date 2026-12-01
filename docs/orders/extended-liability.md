@@ -16,13 +16,21 @@ It's optional: you choose it shipment by shipment, and you pay only for the ship
 | $1,000 | $15 |
 | $2,000 (the maximum) | $30 |
 
-## Add it to a shipment
+## Add it to a shipment {#add-it-to-a-shipment}
 
-<!-- TODO: update the steps and the screenshot once the option is live in Ordflow -->
+<!-- TODO: confirm the option name in Insurance once the service is live, and take a real screenshot -->
 
-When you create the shipment, tick the **extended liability** option.
+You add it in the shipping panel (**Shipments Details**), the same way for postal and Express shipments:
 
-![Extended liability option (screenshot coming soon)](../assets/img/screenshot-placeholder.svg)
+1. Select the order and click **Ship**, as usual. See [Create shipping labels](create-labels.md).
+2. Scroll down to **Insurance**, below **Signature**.
+3. Choose the insurance option instead of **None**.
+4. Click **Create Labels**.
+
+![The Insurance field](../assets/img/orders/insurance-options.jpg){ width="330" }
+
+!!! tip "Choose it per shipment, not in the preset"
+    If you set **Insurance** in a [preset](../setup/presets.md), every shipment made with that preset is covered and charged. Keep **None** in your presets and choose insurance only for the shipments you want to protect.
 
 ## What's covered
 

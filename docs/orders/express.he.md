@@ -20,7 +20,7 @@
 | **Package** | **Your packaging**, עם המידות בס״מ. |
 | **Duty** | **DDU**. ראו בהמשך. |
 | **Purpose** | **Commercial**. |
-| **Signature**,‏ **Insurance** | **Not Required**,‏ **None**. |
+| **Signature**,‏ **Insurance** | **Not Required**,‏ **None**. כדי להגן על משלוח, ראו [הרחבת אחריות](extended-liability.md). |
 
 <div class="grid-2" markdown>
 

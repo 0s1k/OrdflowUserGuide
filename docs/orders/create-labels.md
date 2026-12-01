@@ -42,7 +42,7 @@ The **Shipments Details** panel opens on the right. Click **preset** at the top 
 | **Weight** | The weight **per item**. See the warning below. |
 | **Service** | The shipping service. It must match the destination: see the [rules](rules.md). |
 | **Package**, **Size** | Your packaging and its size in cm. |
-| **Purpose**, **Signature**, **Insurance** | Usually **Commercial**, **Not Required** and **None**. |
+| **Purpose**, **Signature**, **Insurance** | Usually **Commercial**, **Not Required** and **None**. To protect a shipment, see [Extended liability](extended-liability.md). |
 | **VAT Code** | Filled in automatically. See below. |
 
 !!! danger "Weight is per item"
